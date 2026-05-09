@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="fr" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio Premium | [Nom du Client]</title>
+    <meta name="description" content="Portfolio professionnel moderne et élégant.">
+    
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@700;800&display=swap" rel="stylesheet">
+    
+    <!-- Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    
+    <link rel="stylesheet" href="style.css">
+    <link rel="manifest" href="/manifest.json">
+</head>
+<body>
+
+    <!-- Header / Navbar -->
+    <header class="header" id="header">
+        <nav class="nav container">
+            <a href="#" class="logo">LUXE<span>.</span></a>
+            
+            <div class="nav-menu" id="nav-menu">
+                <ul class="nav-list">
+                    <li><a href="#home" class="nav-link active-link">Accueil</a></li>
+                    <li><a href="#about" class="nav-link">À Propos</a></li>
+                    <li><a href="#services" class="nav-link">Services</a></li>
+                    <li><a href="#portfolio" class="nav-link">Projets</a></li>
+                    <li><a href="#contact" class="nav-link">Contact</a></li>
+                </ul>
+                <div class="nav-close" id="nav-close">
+                    <i data-lucide="x"></i>
+                </div>
+            </div>
+
+            <div class="nav-btns">
+                <!-- Theme Change Button -->
+                <button class="theme-button" id="theme-button">
+                    <i data-lucide="moon" class="change-theme" id="theme-icon"></i>
+                </button>
+
+                <div class="nav-toggle" id="nav-toggle">
+                    <i data-lucide="menu"></i>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main class="main">
+        <!-- Hero Section -->
+        <section class="hero section" id="home">
+            <div class="hero-container container grid">
+                <div class="hero-content">
+                    <span class="hero-subtitle reveal">Bienvenue dans mon univers</span>
+                    <h1 class="hero-title reveal">Je suis <br> <span class="highlight">[Nom du Client]</span></h1>
+                    <p class="hero-description reveal">
+                        Créateur d'expériences digitales exceptionnelles. Je transforme vos idées en réalités numériques élégantes et performantes.
+                    </p>
+                    <div class="hero-btns reveal">
+                        <a href="#contact" class="btn btn-primary">Me contacter</a>
+                        <a href="#portfolio" class="btn btn-outline">Voir mes projets</a>
+                    </div>
+                </div>
+
+                <div class="hero-img-wrapper reveal">
+                    <div class="hero-img-bg"></div>
+                    <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?q=80&w=1974&auto=format&fit=crop" alt="Profile Image" class="hero-img">
+                </div>
+            </div>
+            
+            <a href="#about" class="scroll-down">
+                <span class="scroll-text">Scroll</span>
+                <i data-lucide="chevron-down" class="scroll-icon"></i>
+            </a>
+        </section>
+
+        <!-- About Section -->
+        <section class="about section" id="about">
+            <div class="container grid">
+                <div class="about-img-wrapper reveal">
+                    <img src="https://images.unsplash.com/photo-1499750310107-5fef28a66643?q=80&w=2070&auto=format&fit=crop" alt="About Image" class="about-img">
+                    <div class="about-experience">
+                        <span class="exp-number">08+</span>
+                        <span class="exp-text">Années <br> d'Expérience</span>
+                    </div>
+                </div>
+
+                <div class="about-content">
+                    <h2 class="section-title reveal">À Propos de moi</h2>
+                    <p class="about-description reveal">
+                        Passionné par le design et le code, j'accompagne les entreprises dans leur transformation digitale depuis plus de 8 ans. Mon approche combine esthétique premium et efficacité technique.
+                    </p>
+                    
+                    <div class="about-stats grid reveal">
+                        <div class="stat-item">
+                            <span class="stat-number">120+</span>
+                            <p class="stat-text">Projets Réussis</p>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-number">85+</span>
+                            <p class="stat-text">Clients Satisfaits</p>
+                        </div>
+                    </div>
+
+                    <!-- Skills -->
+                    <div class="skills-container reveal">
+                        <h3 class="skills-title">Mes Compétences</h3>
+                        <div class="skills-list">
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span class="skill-name">Web Design</span>
+                                    <span class="skill-percentage">95%</span>
+                                </div>
+                                <div class="skill-bar">
+                                    <span class="skill-progress" style="width: 95%;"></span>
+                                </div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span class="skill-name">Développement Frontend</span>
+                                    <span class="skill-percentage">90%</span>
+                                </div>
+                                <div class="skill-bar">
+                                    <span class="skill-progress" style="width: 90%;"></span>
+                                </div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span class="skill-name">Branding & UI/UX</span>
+                                    <span class="skill-percentage">85%</span>
+                                </div>
+                                <div class="skill-bar">
+                                    <span class="skill-progress" style="width: 85%;"></span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Services Section -->
+        <section class="services section" id="services">
+            <div class="container">
+                <h2 class="section-title text-center reveal">Services Premium</h2>
+                <div class="services-grid grid">
+                    <!-- Service 1 -->
+                    <div class="service-card reveal">
+                        <div class="service-icon">
+                            <i data-lucide="layout"></i>
+                        </div>
+                        <h3 class="service-title">Web Design</h3>
+                        <p class="service-description">Création d'interfaces modernes, épurées et centrées sur l'utilisateur.</p>
+                    </div>
+                    <!-- Service 2 -->
+                    <div class="service-card reveal">
+                        <div class="service-icon">
+                            <i data-lucide="code"></i>
+                        </div>
+                        <h3 class="service-title">Développement</h3>
+                        <p class="service-description">Sites web rapides, sécurisés et optimisés pour tous les supports.</p>
+                    </div>
+                    <!-- Service 3 -->
+                    <div class="service-card reveal">
+                        <div class="service-icon">
+                            <i data-lucide="palette"></i>
+                        </div>
+                        <h3 class="service-title">Branding</h3>
+                        <p class="service-description">Identité visuelle forte pour marquer les esprits de vos clients.</p>
+                    </div>
+                    <!-- Service 4 -->
+                    <div class="service-card reveal">
+                        <div class="service-icon">
+                            <i data-lucide="trending-up"></i>
+                        </div>
+                        <h3 class="service-title">Consulting</h3>
+                        <p class="service-description">Conseils stratégiques pour booster votre présence en ligne.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Portfolio Section -->
+        <section class="portfolio section" id="portfolio">
+            <div class="container">
+                <h2 class="section-title text-center reveal">Mes Réalisations</h2>
+                <div class="portfolio-grid grid">
+                    <!-- Project 1 -->
+                    <div class="portfolio-item reveal">
+                        <img src="https://images.unsplash.com/photo-1522542550221-31fd19575a2d?q=80&w=2070&auto=format&fit=crop" alt="Projet 1" class="portfolio-img">
+                        <div class="portfolio-overlay">
+                            <div class="portfolio-info">
+                                <span class="portfolio-category">Web Design</span>
+                                <h3 class="portfolio-name">E-commerce de Luxe</h3>
+                                <a href="#" class="portfolio-link"><i data-lucide="arrow-up-right"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Project 2 -->
+                    <div class="portfolio-item reveal">
+                        <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?q=80&w=2015&auto=format&fit=crop" alt="Projet 2" class="portfolio-img">
+                        <div class="portfolio-overlay">
+                            <div class="portfolio-info">
+                                <span class="portfolio-category">Application</span>
+                                <h3 class="portfolio-name">Dashboard Financier</h3>
+                                <a href="#" class="portfolio-link"><i data-lucide="arrow-up-right"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Project 3 -->
+                    <div class="portfolio-item reveal">
+                        <img src="https://images.unsplash.com/photo-1551288049-bbbda536339a?q=80&w=2070&auto=format&fit=crop" alt="Projet 3" class="portfolio-img">
+                        <div class="portfolio-overlay">
+                            <div class="portfolio-info">
+                                <span class="portfolio-category">Branding</span>
+                                <h3 class="portfolio-name">Identité Corporate</h3>
+                                <a href="#" class="portfolio-link"><i data-lucide="arrow-up-right"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="text-center mt-3 reveal">
+                    <a href="#" class="btn btn-outline">Voir plus de projets</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Testimonials -->
+        <section class="testimonials section">
+            <div class="container">
+                <h2 class="section-title text-center reveal">Ce qu'ils disent</h2>
+                <div class="testimonials-slider reveal">
+                    <div class="testimonial-card">
+                        <div class="testimonial-quote"><i data-lucide="quote"></i></div>
+                        <p class="testimonial-text">Un travail exceptionnel. Le site est non seulement beau mais aussi extrêmement performant. Je recommande vivement !</p>
+                        <div class="testimonial-profile">
+                            <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?q=80&w=2070&auto=format&fit=crop" alt="Client" class="testimonial-avatar">
+                            <div class="testimonial-info">
+                                <h4 class="testimonial-name">Jean Dupont</h4>
+                                <span class="testimonial-role">CEO, TechForward</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section class="contact section" id="contact">
+            <div class="container grid">
+                <div class="contact-content reveal">
+                    <h2 class="section-title">Parlons de votre projet</h2>
+                    <p class="contact-description">
+                        Disponible pour de nouvelles opportunités. Contactez-moi pour discuter de votre idée.
+                    </p>
+                    
+                    <div class="contact-info">
+                        <div class="contact-info-item">
+                            <i data-lucide="mail"></i>
+                            <div>
+                                <h4>Email</h4>
+                                <a href="mailto:contact@votreclient.com">contact@votreclient.com</a>
+                            </div>
+                        </div>
+                        <div class="contact-info-item">
+                            <i data-lucide="phone"></i>
+                            <div>
+                                <h4>WhatsApp</h4>
+                                <a href="https://wa.me/221XXXXXXXXX" target="_blank">+221 XX XXX XX XX</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="social-links">
+                        <a href="#" class="social-link"><i data-lucide="linkedin"></i></a>
+                        <a href="#" class="social-link"><i data-lucide="twitter"></i></a>
+                        <a href="#" class="social-link"><i data-lucide="instagram"></i></a>
+                    </div>
+                </div>
+
+                <form action="https://formspree.io/f/xbdwlnqq" method="POST" class="contact-form reveal">
+                    <div class="form-group">
+                        <label for="name">Nom Complet</label>
+                        <input type="text" name="name" id="name" placeholder="Votre nom" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email</label>
+                        <input type="email" name="_replyto" id="email" placeholder="votre@email.com" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Message</label>
+                        <textarea name="message" id="message" rows="5" placeholder="Parlez-moi de votre projet..." required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary btn-block">Envoyer le message</button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container text-center">
+            <a href="#" class="logo">LUXE<span>.</span></a>
+            <p class="footer-copy">&copy; 2026 [Nom du Client]. Tous droits réservés.</p>
+        </div>
+    </footer>
+
+    <!-- Back to top -->
+    <a href="#" class="scrollup" id="scroll-up">
+        <i data-lucide="arrow-up"></i>
+    </a>
+
+    <script src="script.js"></script>
+    <script>
+        // Initialize Lucide icons
+        lucide.createIcons();
+
+        // Register Service Worker
+        if ('serviceWorker' in navigator) {
+            window.addEventListener('load', () => {
+                navigator.serviceWorker.register('/sw.js')
+                    .then(reg => console.log('Service Worker enregistré !', reg))
+                    .catch(err => console.error('Erreur d\'enregistrement du Service Worker :', err));
+            });
+        }
+    </script>
+</body>
+</html>
